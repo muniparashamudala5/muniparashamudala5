@@ -16,9 +16,9 @@
 <a href="#github-statistics">Statistics</a> &nbsp;·&nbsp;
 <a href="#experience">Experience</a> &nbsp;·&nbsp;
 <a href="#currently-learning">Learning</a> &nbsp;·&nbsp;
+<a href="#contact">Contact</a>
 <a href="https://muniparash.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0B9981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
-<a href="#contact">Contact</a>
 
 </div>
 
