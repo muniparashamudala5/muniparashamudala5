@@ -1,249 +1,197 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4338CA,100:06B6D4&height=220&section=header&text=MUNI%20PARASH%20AMUDALA&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%2F%20ML%20Engineer%20%7C%20Building%20Intelligent%20Systems&descAlignY=55&descSize=18)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:059669&height=140&section=header&text=Muni%20Parash%20Amudala&fontSize=38&fontColor=ECFDF5&fontAlignY=45&desc=AI%20%2F%20ML%20Engineer&descSize=16&descAlignY=72&descColor=6EE7B7" width="100%" alt="Muni Parash Amudala, AI / ML Engineer" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=23&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Machine+Learning+Engineer;Computer+Vision+%7C+NLP+%7C+RAG+Systems;B.Tech+CSE+(AI+%26+ML)+%40+SVCE;Turning+Data+into+Deployable+Intelligence" alt="Typing SVG" />
+**AI/ML Engineer &nbsp;|&nbsp; Data Science Enthusiast &nbsp;|&nbsp; Generative AI Developer**
+
+<a href="https://github.com/muniparashamudala5">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=620&height=40&lines=Machine+learning+and+computer+vision;RAG+and+LLM+applications;ML+models+served+with+FastAPI+and+Docker;Learning+MLOps+and+agentic+AI" alt="Machine learning and computer vision, RAG and LLM applications, ML models served with FastAPI and Docker, learning MLOps and agentic AI" />
 </a>
 
 <br/>
 
-![CGPA](https://img.shields.io/badge/CGPA-8.89%2F10-4338CA?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Degree](https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20ML)-4F46E5?style=for-the-badge&logo=readthedocs&logoColor=white)
-![Location](https://img.shields.io/badge/India-1E1B4B?style=for-the-badge&logo=googlemaps&logoColor=white)
-
-<br/>
-
-<!-- Update the portfolio link below once available -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muniparashamudala)
-[![Email](https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muniparasha@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muniparashamudala5)
-
-![Profile Views](https://komarev.com/ghpvc/?username=muniparashamudala5&color=4338ca&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/muniparashamudala5?style=for-the-badge&color=4f46e5&labelColor=0b1120)
-![Stars](https://img.shields.io/github/stars/muniparashamudala5?style=for-the-badge&color=06b6d4&labelColor=0b1120)
+<a href="#about">About</a> &nbsp;·&nbsp;
+<a href="#skills">Skills</a> &nbsp;·&nbsp;
+<a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+<a href="#github-statistics">Statistics</a> &nbsp;·&nbsp;
+<a href="#experience">Experience</a> &nbsp;·&nbsp;
+<a href="#currently-learning">Learning</a> &nbsp;·&nbsp;
+<a href="#contact">Contact</a>
 
 </div>
 
 ---
 
-### 🧠 About Me
+## About
 
-```yaml
-name: "Muni Parasha Amudala"
-role: "Machine Learning Engineer / AI Engineer"
-focus: ["Machine Learning", "Deep Learning", "Computer Vision", "RAG / LLM Systems"]
-recent_experience: "ML Intern @ Crodvtech (6 months)"
-education: "B.Tech CSE (AI & ML) — Sri Venkateswara College of Engineering, 2022–2025"
-```
+I build machine learning systems end to end: cleaning data, engineering features, training and evaluating models, then serving them through APIs. My interests are intelligent applications and scalable AI solutions, with a current focus on computer vision, retrieval-augmented generation (RAG), and the MLOps practices that keep models reliable in production.
 
-I'm an AI/ML engineer who enjoys turning messy, real-world data into models that actually ship. My background spans **predictive modeling on large-scale datasets, computer-vision pipelines, and Retrieval-Augmented Generation systems**, with hands-on experience taking models from a notebook into a live API using FastAPI.
-
-I care about the unglamorous parts of ML that make the difference in production — data cleaning, class-imbalance handling, feature engineering, and honest evaluation with precision-recall metrics rather than vanity accuracy numbers.
-
-**🎯 Open To:** Machine Learning Engineer roles · AI Engineer roles · Data Science internships/full-time · Research collaborations in CV/NLP
+- **Education:** B.Tech in Computer Science and Engineering (AI & ML), Sri Venkateswara College of Engineering, 2022 to 2025
+- **Focus areas:** Machine learning, computer vision, LLM applications
+- **Open to:** Machine Learning Engineer and AI Engineer roles
 
 ---
 
-### 🛠️ Tech Stack
+## Skills
 
-<div align="center">
-
-**Languages**
-<br/>
-![Skills](https://skillicons.dev/icons?i=py)
-![SQL](https://img.shields.io/badge/SQL-1E1B4B?style=flat-square&logo=postgresql&logoColor=white)
-
-**ML / Deep Learning**
-<br/>
-![Skills](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv)
-
-**Backend & Tooling**
-<br/>
-![Skills](https://skillicons.dev/icons?i=fastapi,git,githubactions)
-
-**Data & Notebooks**
-<br/>
-![Pandas](https://img.shields.io/badge/Pandas-4338CA?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-4F46E5?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-06B6D4?style=flat-square&logo=jupyter&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1E1B4B?style=flat-square&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4338CA?style=flat-square&logoColor=white)
-
-</div>
-
----
-
-### 🤖 AI / ML Expertise
-
-| Domain | Proficiency | Details |
-|---|---|---|
-| Classical ML | ⭐⭐⭐⭐☆ | Scikit-learn, XGBoost, LightGBM — predictive modeling on 200K+ record datasets, resampling for class imbalance |
-| Deep Learning | ⭐⭐⭐⭐☆ | TensorFlow, PyTorch — model training, hyperparameter tuning, evaluation via precision-recall |
-| Computer Vision | ⭐⭐⭐⭐☆ | OpenCV, CNN/YOLO-based pipelines for real-time detection tasks |
-| NLP / LLMs | ⭐⭐⭐☆☆ | LangChain, Hugging Face Transformers — RAG pipelines, embeddings, chunking & retrieval optimization |
-| Model Deployment | ⭐⭐⭐☆☆ | FastAPI — serving trained models via real-time inference endpoints |
-
----
-
-### 🚀 Featured Projects
-
-<details>
-<summary><b>🚦 Traffic Violation Detection using Machine Learning</b></summary>
-<br/>
-
-Real-time computer-vision pipeline for detecting traffic violations, trained on a custom dataset using CNN/YOLO-based models.
+Technologies below are ones I have used in projects or work. What I am still learning is listed separately in [Currently Learning](#currently-learning).
 
 | | |
-|---|---|
-| **Stack** | Python, OpenCV, Scikit-learn |
-| **Scale** | Custom video dataset, real-world traffic footage |
-| **Performance** | Evaluated with precision-recall metrics to handle class imbalance |
-| **Robustness** | Parameters optimized to perform across varying video conditions |
-| **Recognition** | 🏆 Best Project — undergraduate AI & ML specialization |
-| **Repository** | _add repo link here_ |
+| :-- | :-- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=10B981) ![SQL](https://img.shields.io/badge/SQL-1F2937?style=flat-square&logoColor=10B981) |
+| **Data & ML** | ![Pandas](https://img.shields.io/badge/Pandas-1F2937?style=flat-square&logo=pandas&logoColor=10B981) ![NumPy](https://img.shields.io/badge/NumPy-1F2937?style=flat-square&logo=numpy&logoColor=10B981) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=10B981) ![XGBoost](https://img.shields.io/badge/XGBoost-1F2937?style=flat-square&logoColor=10B981) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1F2937?style=flat-square&logo=tensorflow&logoColor=10B981) ![PyTorch](https://img.shields.io/badge/PyTorch-1F2937?style=flat-square&logo=pytorch&logoColor=10B981) |
+| **Computer Vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-1F2937?style=flat-square&logo=opencv&logoColor=10B981) ![YOLO](https://img.shields.io/badge/YOLO-1F2937?style=flat-square&logoColor=10B981) |
+| **Generative AI** | ![LangChain](https://img.shields.io/badge/LangChain-1F2937?style=flat-square&logo=langchain&logoColor=10B981) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1F2937?style=flat-square&logo=huggingface&logoColor=10B981) ![Gemini API](https://img.shields.io/badge/Gemini%20API-1F2937?style=flat-square&logo=googlegemini&logoColor=10B981) ![RAG](https://img.shields.io/badge/RAG-1F2937?style=flat-square&logoColor=10B981) ![Embeddings](https://img.shields.io/badge/Embeddings-1F2937?style=flat-square&logoColor=10B981) |
+| **Backend & Deployment** | ![FastAPI](https://img.shields.io/badge/FastAPI-1F2937?style=flat-square&logo=fastapi&logoColor=10B981) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1F2937?style=flat-square&logoColor=10B981) ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=10B981) |
+| **Visualization** | ![Matplotlib](https://img.shields.io/badge/Matplotlib-1F2937?style=flat-square&logoColor=10B981) ![Seaborn](https://img.shields.io/badge/Seaborn-1F2937?style=flat-square&logoColor=10B981) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=10B981) ![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=10B981) ![Jupyter](https://img.shields.io/badge/Jupyter-1F2937?style=flat-square&logo=jupyter&logoColor=10B981) ![VS Code](https://img.shields.io/badge/VS%20Code-1F2937?style=flat-square&logoColor=10B981) |
 
-Designed the preprocessing and evaluation workflow end-to-end, with a focus on real-world applicability rather than benchmark-only performance.
+<!--
+HELD BACK until a project or work experience backs them up. Move any of these
+into the table above once you can point to where you used them:
+Java, C, Keras, Flask, FAISS, Vector Databases, Apache Kafka, Apache Airflow,
+PySpark, Power BI, Tableau
 
-</details>
-
-<details>
-<summary><b>📄 RAG-Based Document Chatbot</b></summary>
-<br/>
-
-Retrieval-Augmented Generation pipeline enabling accurate, document-grounded question answering.
-
-| | |
-|---|---|
-| **Stack** | Python, LangChain, Hugging Face Transformers |
-| **Scale** | Document-level embedding & vector indexing |
-| **Performance** | Improved contextual accuracy via optimized chunking & retrieval |
-| **Impact** | Enables grounded Q&A over custom document sets |
-| **Repository** | _add repo link here_ |
-
-Built the full pipeline — chunking strategy, embedding generation, and retrieval tuning — to reduce hallucination and improve answer relevance.
-
-</details>
+Badge format (copy and change the name and logo):
+![Name](https://img.shields.io/badge/Name-1F2937?style=flat-square&logo=name&logoColor=10B981)
+-->
 
 ---
 
-### 💼 Experience
+## Featured Projects
 
-**Machine Learning Intern** · Crodvtech
-`Oct 2025 – April 2026 (6 months)`
+### 01 · Traffic Violation Detection
 
-Developed predictive models on datasets exceeding 200,000 records, taking them from raw data to production-ready inference endpoints.
+> Computer-vision pipeline for traffic rule enforcement. Detects riders without helmets and locates number plates using OpenCV, with Haar cascade classifiers and a YOLOv3 configuration. Recognised as the Best Project in my undergraduate AI & ML specialization.
 
-- Performed extensive data cleaning and resolved inconsistencies across large, messy datasets
-- Addressed severe class imbalance using resampling strategies
-- Conducted feature engineering and hyperparameter tuning to improve model performance
-- Integrated trained models into backend systems using FastAPI for real-time inference
-- Evaluated model performance using precision-recall metrics to ensure robustness
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=10B981) ![OpenCV](https://img.shields.io/badge/OpenCV-1F2937?style=flat-square&logo=opencv&logoColor=10B981) ![YOLO](https://img.shields.io/badge/YOLO-1F2937?style=flat-square&logoColor=10B981) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-065F46?style=flat-square&logoColor=ECFDF5)
 
-`Python` `Scikit-learn` `FastAPI` `Feature Engineering` `Model Evaluation`
+[**View repository →**](https://github.com/muniparashamudala5/Helmet_detection)
 
----
+<!--
+Add to the description once the repo supports it: triple-riding detection,
+license plate recognition (OCR). A README in the repo would also help.
+-->
 
-### 🏆 Achievements
+### 02 · Customer Churn Prediction
 
-<div align="center">
+> End-to-end classification project on the Telco Customer Churn dataset (7,043 customers, about 26.5% churn). Covers data cleaning, feature engineering, a Logistic Regression baseline, and an XGBoost model tuned with randomized search (5-fold cross-validation, F1 scoring to handle the class imbalance). Evaluated on a held-out test set and served through a FastAPI `/predict` endpoint, containerised with Docker, with API tests.
 
-| Recognition | Details |
-|---|---|
-| Best Project Award | Traffic Violation Detection — undergraduate AI & ML specialization |
-| Academic Excellence | 8.89 CGPA in B.Tech CSE (AI & ML) |
-| Diploma Distinction | 88.06% in Electronics & Communications |
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=10B981) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=10B981) ![XGBoost](https://img.shields.io/badge/XGBoost-1F2937?style=flat-square&logoColor=10B981) ![FastAPI](https://img.shields.io/badge/FastAPI-1F2937?style=flat-square&logo=fastapi&logoColor=10B981) ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=10B981) ![Classification](https://img.shields.io/badge/Classification-065F46?style=flat-square&logoColor=ECFDF5)
 
-</div>
+[**View repository →**](https://github.com/muniparashamudala5/Churn-prediction) &nbsp;·&nbsp; [**API docs →**](https://churn-prediction-fb3h.onrender.com/docs)
 
----
+### 03 · Video Game Recommender
 
-### 📜 Certifications
+> Notebook project covering data exploration, cleaning, analysis, and visualization of a video game dataset, with a content-based recommendation system built using Pandas and Scikit-learn.
 
-**Microsoft**
-<br/>
-![Microsoft](https://img.shields.io/badge/Career%20Essentials%20in%20Generative%20AI-4338CA?style=flat-square&logo=microsoft&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=10B981) ![Pandas](https://img.shields.io/badge/Pandas-1F2937?style=flat-square&logo=pandas&logoColor=10B981) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=10B981) ![Jupyter](https://img.shields.io/badge/Jupyter-1F2937?style=flat-square&logo=jupyter&logoColor=10B981) ![Recommender Systems](https://img.shields.io/badge/Recommender%20Systems-065F46?style=flat-square&logoColor=ECFDF5)
 
-**Simplilearn**
-<br/>
-![Simplilearn](https://img.shields.io/badge/Introduction%20to%20Data%20Science-4F46E5?style=flat-square&logo=simplilearn&logoColor=white)
+[**View repository →**](https://github.com/muniparashamudala5/Video-Games-Recommender-)
 
----
+### 04 · Generative AI Applications
 
-### 📊 GitHub Analytics
+> Two LLM-based applications: a document question-answering app that uses retrieval-augmented generation over PDF files, and a chatbot built on the Google Gemini API.
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=10B981) ![RAG](https://img.shields.io/badge/RAG-1F2937?style=flat-square&logoColor=10B981) ![Gemini API](https://img.shields.io/badge/Gemini%20API-1F2937?style=flat-square&logo=googlegemini&logoColor=10B981) ![Generative AI](https://img.shields.io/badge/Generative%20AI-065F46?style=flat-square&logoColor=ECFDF5)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muniparashamudala5&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=22D3EE&icon_color=4F46E5&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=muniparashamudala5&theme=tokyonight&hide_border=true&background=0B1120&stroke=4F46E5&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
+[**Chat With Your PDF (RAG) →**](https://github.com/muniparashamudala5/Chat-With-Your-PDF-RAG) &nbsp;·&nbsp; [**Gemini ChatBot →**](https://github.com/muniparashamudala5/ChatBot)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muniparashamudala5&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=c9d1d9" />
+<!--
+Add to the stack badges once confirmed in the code: LangChain, FAISS,
+embedding model name, Streamlit, etc.
+-->
 
-</div>
+<!--
+PROJECT CARDS READY TO PUBLISH. These are not shown because no public
+repository for them was found on the profile. Publish each repo, then
+uncomment its block and fill in the link.
 
-### 🏅 GitHub Trophies
+### Movie Recommendation System
 
-<div align="center">
+> Content-based and collaborative filtering recommenders on the MovieLens dataset, evaluated with RMSE and Precision@K.
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=muniparashamudala5&theme=algolia&no-frame=true&margin-w=10&column=7)
+[**View repository →**](https://github.com/muniparashamudala5/REPO-NAME)
 
-</div>
+### Amazon Sales Data Analysis
 
-### 📈 Contribution Activity
+> Cleaning, exploratory analysis, and visualization of 100K+ transactions.
 
-<div align="center">
+[**View repository →**](https://github.com/muniparashamudala5/REPO-NAME)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=muniparashamudala5&theme=react-dark&hide_border=true&bg_color=0B1120&color=22D3EE&line=4F46E5&point=ffffff)
+### IMDB Sentiment Analysis
 
-</div>
+> LSTM-based deep learning model for sentiment classification of movie reviews (NLP).
 
-### 🐍 Contribution Snake
+[**View repository →**](https://github.com/muniparashamudala5/REPO-NAME)
+-->
 
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/muniparashamudala5/muniparashamudala5/output/github-contribution-grid-snake-dark.svg)
-
-</div>
+[**All repositories →**](https://github.com/muniparashamudala5?tab=repositories)
 
 ---
 
-### 🎯 Current Focus
+## GitHub Statistics
 
-```yaml
-Learning:
-  - Advanced RAG architectures & agentic LLM workflows
-  - Model optimization for production inference
-Building:
-  - End-to-end ML systems with FastAPI backends
-  - Computer vision pipelines for real-world deployment
-Exploring:
-  - LLM fine-tuning and evaluation frameworks
-  - MLOps practices for reliable model shipping
-Open To:
-  - Machine Learning Engineer / AI Engineer roles
-  - Research collaborations in CV & NLP
-```
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=muniparashamudala5&theme=dark&hide_border=true&background=161B22&ring=10B981&fire=10B981&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=10B981&sideLabels=9CA3AF&dates=6B7280" alt="GitHub contribution streak and total contributions" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muniparashamudala5&layout=compact&hide_border=true&bg_color=161B22&title_color=10B981&text_color=C9D1D9&langs_count=6" alt="Most used programming languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muniparashamudala5&bg_color=161B22&color=10B981&line=10B981&point=E5E7EB&area=true&area_color=10B981&hide_border=true&title_color=10B981" alt="GitHub contribution activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=muniparashamudala5&label=Profile+views&color=10B981&labelColor=161B22&style=flat-square" alt="Profile views counter" />
+</p>
 
 ---
 
-### 📫 Connect With Me
+## Experience
 
-<div align="center">
+### Machine Learning Intern &nbsp;·&nbsp; CRODVTECH
+<sub>October 2025 to April 2026</sub>
 
-[![Gmail](https://img.shields.io/badge/Gmail-4338CA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muniparasha@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muniparashamudala)
-[![GitHub](https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muniparashamudala5)
-[![Portfolio](https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](#)
+Built predictive models on datasets of more than 200,000 records and took them from raw data to real-time inference endpoints.
 
-</div>
+- Cleaned large, inconsistent datasets and handled severe class imbalance with resampling strategies
+- Engineered features and tuned hyperparameters to improve model performance
+- Evaluated models with precision-recall metrics rather than accuracy alone
+- Integrated trained models into backend applications using FastAPI
+- Mentored and trained fellow interns
+
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=10B981) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=10B981) ![FastAPI](https://img.shields.io/badge/FastAPI-1F2937?style=flat-square&logo=fastapi&logoColor=10B981) ![Feature Engineering](https://img.shields.io/badge/Feature%20Engineering-1F2937?style=flat-square&logoColor=10B981)
+
+### Education and Certifications
+
+- **B.Tech, Computer Science and Engineering (AI & ML)**, Sri Venkateswara College of Engineering, 2022 to 2025. CGPA 8.89 / 10
+- **Career Essentials in Generative AI**, Microsoft
+- **Introduction to Data Science**, Simplilearn
 
 ---
 
-<div align="center">
+## Currently Learning
 
-_"Good models don't just predict — they hold up when the data gets messy."_
+Skills I am actively building and have not yet shipped in a project.
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4338CA,100:0F172A&height=120&section=footer)
+| Area | Focus |
+| :-- | :-- |
+| ![MLOps](https://img.shields.io/badge/MLOps-0B3D2E?style=flat-square&logoColor=6EE7B7) | Taking models from notebooks to reliable, monitored production systems |
+| ![Kubernetes](https://img.shields.io/badge/Kubernetes-0B3D2E?style=flat-square&logo=kubernetes&logoColor=6EE7B7) | Orchestrating containers, building on my Docker experience |
+| ![MLflow](https://img.shields.io/badge/MLflow-0B3D2E?style=flat-square&logo=mlflow&logoColor=6EE7B7) | Experiment tracking and model management |
+| ![CI/CD](https://img.shields.io/badge/CI%2FCD-0B3D2E?style=flat-square&logo=githubactions&logoColor=6EE7B7) | Automated testing and deployment pipelines for ML services |
+| ![RAG Architecture](https://img.shields.io/badge/RAG%20Architecture-0B3D2E?style=flat-square&logoColor=6EE7B7) | Retrieval design, chunking, and evaluation |
+| ![LLM Engineering](https://img.shields.io/badge/LLM%20Application%20Engineering-0B3D2E?style=flat-square&logoColor=6EE7B7) | Building and evaluating applications on top of LLMs |
+| ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0B3D2E?style=flat-square&logoColor=6EE7B7) | Tool-using and multi-step LLM workflows |
 
-</div>
+---
+
+## Contact
+
+<p align="center">
+  <a href="https://github.com/muniparashamudala5"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=10B981" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/muniparashamudala"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn" /></a>
+  <a href="mailto:parash.official7227@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" /></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:059669&height=60&section=footer" width="100%" alt="" />
