@@ -8,9 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=620&height=40&lines=Machine+learning+and+computer+vision;RAG+and+LLM+applications;ML+models+served+with+FastAPI+and+Docker;Learning+MLOps+and+agentic+AI" alt="Machine learning and computer vision, RAG and LLM applications, ML models served with FastAPI and Docker, learning MLOps and agentic AI" />
 </a>
 
-<a href="https://muniparash.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0B9981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-
 <br/>
 
 <a href="#about">About</a> &nbsp;·&nbsp;
@@ -19,6 +16,8 @@
 <a href="#github-statistics">Statistics</a> &nbsp;·&nbsp;
 <a href="#experience">Experience</a> &nbsp;·&nbsp;
 <a href="#currently-learning">Learning</a> &nbsp;·&nbsp;
+<a href="https://muniparash.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0B9981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 <a href="#contact">Contact</a>
 
 </div>
