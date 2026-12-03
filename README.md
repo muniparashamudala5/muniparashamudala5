@@ -16,8 +16,8 @@
 <a href="#github-statistics">Statistics</a> &nbsp;·&nbsp;
 <a href="#experience">Experience</a> &nbsp;·&nbsp;
 <a href="#currently-learning">Learning</a> &nbsp;·&nbsp;
-<a href="#contact">Contact</a>
-<a href="https://muniparash.vercel.app" target="_blank" rel="noopener noreferrer">Portfolio</a> ·&nbsp;·&nbsp;
+<a href="#contact">Contact</a> &nbsp;·&nbsp;
+<a href="https://muniparash.vercel.app" target="_blank" rel="noopener noreferrer">Portfolio</a> &nbsp;·&nbsp;
 
 </div>
 
