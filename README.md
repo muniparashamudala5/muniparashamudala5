@@ -192,6 +192,9 @@ Skills I am actively building and have not yet shipped in a project.
   <a href="https://github.com/muniparashamudala5"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=10B981" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/muniparashamudala"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn" /></a>
   <a href="mailto:parash.official7227@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" /></a>
+  <a href="https://muniparash.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0B9981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+
+</a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:059669&height=60&section=footer" width="100%" alt="" />
